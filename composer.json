@@ -1,0 +1,13 @@
+{
+    "name": "equipe/clinica-oo",
+    "description": "Sistema de Gestão de Clínica Odontológica em POO e MVC",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
